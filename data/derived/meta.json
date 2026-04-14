@@ -1,0 +1,9 @@
+{
+  "fetch_timestamp": "2026-04-14T22:24:31.048917+00:00",
+  "pr_count": 1061,
+  "commit_count": 6850,
+  "date_range": {
+    "since": "2026-01-14",
+    "until": "2026-04-14"
+  }
+}

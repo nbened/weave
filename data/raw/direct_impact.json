@@ -1,0 +1,911 @@
+[
+  {
+    "username": "adamleithp",
+    "display_name": "Adam Leith",
+    "total_insertions": 38239,
+    "churned_lines": 20966,
+    "surviving_lines": 17273,
+    "churn_rate": 0.5483,
+    "commits": 128
+  },
+  {
+    "username": "ryans-posthog",
+    "display_name": "ryans-posthog",
+    "total_insertions": 404,
+    "churned_lines": 162,
+    "surviving_lines": 242,
+    "churn_rate": 0.401,
+    "commits": 5
+  },
+  {
+    "username": "rafaeelaudibert",
+    "display_name": "Rafael Audibert",
+    "total_insertions": 68813,
+    "churned_lines": 28625,
+    "surviving_lines": 40188,
+    "churn_rate": 0.416,
+    "commits": 142
+  },
+  {
+    "username": "sampennington",
+    "display_name": "Sam Pennington",
+    "total_insertions": 34303,
+    "churned_lines": 14790,
+    "surviving_lines": 19513,
+    "churn_rate": 0.4312,
+    "commits": 161
+  },
+  {
+    "username": "haacked",
+    "display_name": "Phil Haack",
+    "total_insertions": 33513,
+    "churned_lines": 17143,
+    "surviving_lines": 16370,
+    "churn_rate": 0.5115,
+    "commits": 122
+  },
+  {
+    "username": "estefaniarabadan",
+    "display_name": "estefania",
+    "total_insertions": 7480,
+    "churned_lines": 3979,
+    "surviving_lines": 3501,
+    "churn_rate": 0.532,
+    "commits": 49
+  },
+  {
+    "username": "brandonleung",
+    "display_name": "Brandon",
+    "total_insertions": 406,
+    "churned_lines": 0,
+    "surviving_lines": 406,
+    "churn_rate": 0.0,
+    "commits": 4
+  },
+  {
+    "username": "cvolzer3",
+    "display_name": "Chris Volzer",
+    "total_insertions": 12644,
+    "churned_lines": 5987,
+    "surviving_lines": 6657,
+    "churn_rate": 0.4735,
+    "commits": 40
+  },
+  {
+    "username": "Piccirello",
+    "display_name": "Tom Piccirello",
+    "total_insertions": 12508,
+    "churned_lines": 3583,
+    "surviving_lines": 8925,
+    "churn_rate": 0.2865,
+    "commits": 78
+  },
+  {
+    "username": "posthog[bot]",
+    "display_name": "posthog[bot]",
+    "total_insertions": 19827,
+    "churned_lines": 7108,
+    "surviving_lines": 12719,
+    "churn_rate": 0.3585,
+    "commits": 128
+  },
+  {
+    "username": "benjackwhite",
+    "display_name": "Ben White",
+    "total_insertions": 9899,
+    "churned_lines": 3024,
+    "surviving_lines": 6875,
+    "churn_rate": 0.3055,
+    "commits": 33
+  },
+  {
+    "username": "lricoy",
+    "display_name": "Lucas Ricoy",
+    "total_insertions": 13324,
+    "churned_lines": 4396,
+    "surviving_lines": 8928,
+    "churn_rate": 0.3299,
+    "commits": 69
+  },
+  {
+    "username": "patricio-posthog",
+    "display_name": "Patricio",
+    "total_insertions": 4583,
+    "churned_lines": 2454,
+    "surviving_lines": 2129,
+    "churn_rate": 0.5355,
+    "commits": 31
+  },
+  {
+    "username": "reecejones",
+    "display_name": "Reece Jones",
+    "total_insertions": 23512,
+    "churned_lines": 8031,
+    "surviving_lines": 15481,
+    "churn_rate": 0.3416,
+    "commits": 96
+  },
+  {
+    "username": "MarconLP",
+    "display_name": "Marcus Hof",
+    "total_insertions": 14181,
+    "churned_lines": 3799,
+    "surviving_lines": 10382,
+    "churn_rate": 0.2679,
+    "commits": 34
+  },
+  {
+    "username": "tomasfarias",
+    "display_name": "Tom Owers",
+    "total_insertions": 29798,
+    "churned_lines": 10239,
+    "surviving_lines": 19559,
+    "churn_rate": 0.3436,
+    "commits": 127
+  },
+  {
+    "username": "vojtechbartos",
+    "display_name": "Vojta Barto\u0161",
+    "total_insertions": 95755,
+    "churned_lines": 53985,
+    "surviving_lines": 41770,
+    "churn_rate": 0.5638,
+    "commits": 40
+  },
+  {
+    "username": "danielcarletti",
+    "display_name": "Daniel RC",
+    "total_insertions": 11562,
+    "churned_lines": 3360,
+    "surviving_lines": 8202,
+    "churn_rate": 0.2906,
+    "commits": 19
+  },
+  {
+    "username": "jose-sequeira",
+    "display_name": "Jos\u00e9 Sequeira",
+    "total_insertions": 46026,
+    "churned_lines": 22725,
+    "surviving_lines": 23301,
+    "churn_rate": 0.4937,
+    "commits": 100
+  },
+  {
+    "username": "danielvisca",
+    "display_name": "Daniel Visca",
+    "total_insertions": 8,
+    "churned_lines": 0,
+    "surviving_lines": 8,
+    "churn_rate": 0.0,
+    "commits": 1
+  },
+  {
+    "username": "fasyy612",
+    "display_name": "Hayne Ryu",
+    "total_insertions": 5476,
+    "churned_lines": 1880,
+    "surviving_lines": 3596,
+    "churn_rate": 0.3433,
+    "commits": 60
+  },
+  {
+    "username": "jordanm-posthog",
+    "display_name": "Jordan Mryyan",
+    "total_insertions": 114054,
+    "churned_lines": 6674,
+    "surviving_lines": 107380,
+    "churn_rate": 0.0585,
+    "commits": 72
+  },
+  {
+    "username": "dependabot[bot]",
+    "display_name": "dependabot[bot]",
+    "total_insertions": 11239,
+    "churned_lines": 211,
+    "surviving_lines": 11028,
+    "churn_rate": 0.0188,
+    "commits": 18
+  },
+  {
+    "username": "frankh",
+    "display_name": "Frank Hamand",
+    "total_insertions": 13573,
+    "churned_lines": 4897,
+    "surviving_lines": 8676,
+    "churn_rate": 0.3608,
+    "commits": 52
+  },
+  {
+    "username": "jonmcwest",
+    "display_name": "Jon McCallum",
+    "total_insertions": 19886,
+    "churned_lines": 7814,
+    "surviving_lines": 12072,
+    "churn_rate": 0.3929,
+    "commits": 95
+  },
+  {
+    "username": "andehen",
+    "display_name": "Anders",
+    "total_insertions": 11598,
+    "churned_lines": 5119,
+    "surviving_lines": 6479,
+    "churn_rate": 0.4414,
+    "commits": 62
+  },
+  {
+    "username": "meikelmosby",
+    "display_name": "Meikel Ratz",
+    "total_insertions": 11877,
+    "churned_lines": 3389,
+    "surviving_lines": 8488,
+    "churn_rate": 0.2853,
+    "commits": 61
+  },
+  {
+    "username": "yasen-posthog",
+    "display_name": "Yasen",
+    "total_insertions": 20496,
+    "churned_lines": 5433,
+    "surviving_lines": 15063,
+    "churn_rate": 0.2651,
+    "commits": 95
+  },
+  {
+    "username": "gantoine",
+    "display_name": "Georges-Antoine Assi",
+    "total_insertions": 37082,
+    "churned_lines": 11889,
+    "surviving_lines": 25193,
+    "churn_rate": 0.3206,
+    "commits": 50
+  },
+  {
+    "username": "rnegron",
+    "display_name": "Ra\u00fal Negr\u00f3n-Otero",
+    "total_insertions": 6877,
+    "churned_lines": 3196,
+    "surviving_lines": 3681,
+    "churn_rate": 0.4647,
+    "commits": 49
+  },
+  {
+    "username": "andrewm4894",
+    "display_name": "Andrew Maguire",
+    "total_insertions": 53945,
+    "churned_lines": 33163,
+    "surviving_lines": 20782,
+    "churn_rate": 0.6148,
+    "commits": 254
+  },
+  {
+    "username": "orian",
+    "display_name": "Pawe\u0142 Szczur",
+    "total_insertions": 4160,
+    "churned_lines": 2225,
+    "surviving_lines": 1935,
+    "churn_rate": 0.5349,
+    "commits": 34
+  },
+  {
+    "username": "richardsolomou",
+    "display_name": "Richard Solomou",
+    "total_insertions": 22667,
+    "churned_lines": 8730,
+    "surviving_lines": 13937,
+    "churn_rate": 0.3851,
+    "commits": 50
+  },
+  {
+    "username": "tuehaulund",
+    "display_name": "Tue Haulund",
+    "total_insertions": 44741,
+    "churned_lines": 23439,
+    "surviving_lines": 21302,
+    "churn_rate": 0.5239,
+    "commits": 80
+  },
+  {
+    "username": "inkeep[bot]",
+    "display_name": "inkeep[bot]",
+    "total_insertions": 654,
+    "churned_lines": 171,
+    "surviving_lines": 483,
+    "churn_rate": 0.2615,
+    "commits": 27
+  },
+  {
+    "username": "sakce",
+    "display_name": "Jovan Sakovic",
+    "total_insertions": 29121,
+    "churned_lines": 16088,
+    "surviving_lines": 13033,
+    "churn_rate": 0.5525,
+    "commits": 143
+  },
+  {
+    "username": "rodrigoi",
+    "display_name": "Rodrigo Iloro",
+    "total_insertions": 27152,
+    "churned_lines": 6948,
+    "surviving_lines": 20204,
+    "churn_rate": 0.2559,
+    "commits": 69
+  },
+  {
+    "username": "lucasheriques",
+    "display_name": "Lucas Faria",
+    "total_insertions": 15097,
+    "churned_lines": 5857,
+    "surviving_lines": 9240,
+    "churn_rate": 0.388,
+    "commits": 36
+  },
+  {
+    "username": "mattpua",
+    "display_name": "Matt Pua",
+    "total_insertions": 25399,
+    "churned_lines": 6359,
+    "surviving_lines": 19040,
+    "churn_rate": 0.2504,
+    "commits": 120
+  },
+  {
+    "username": "pauldambra",
+    "display_name": "Paul D'Ambra",
+    "total_insertions": 27950,
+    "churned_lines": 11779,
+    "surviving_lines": 16171,
+    "churn_rate": 0.4214,
+    "commits": 238
+  },
+  {
+    "username": "georgemunyoro",
+    "display_name": "George Munyoro",
+    "total_insertions": 91027,
+    "churned_lines": 74691,
+    "surviving_lines": 16336,
+    "churn_rate": 0.8205,
+    "commits": 44
+  },
+  {
+    "username": "ordehi",
+    "display_name": "Joshua Ordehi",
+    "total_insertions": 4450,
+    "churned_lines": 10,
+    "surviving_lines": 4440,
+    "churn_rate": 0.0022,
+    "commits": 25
+  },
+  {
+    "username": "dmarchuk",
+    "display_name": "Daniel Marchuk",
+    "total_insertions": 7043,
+    "churned_lines": 4259,
+    "surviving_lines": 2784,
+    "churn_rate": 0.6047,
+    "commits": 40
+  },
+  {
+    "username": "ksvat",
+    "display_name": "Kim Svatos Dugan",
+    "total_insertions": 5319,
+    "churned_lines": 2328,
+    "surviving_lines": 2991,
+    "churn_rate": 0.4377,
+    "commits": 38
+  },
+  {
+    "username": "luke-belton",
+    "display_name": "Luke Belton",
+    "total_insertions": 3395,
+    "churned_lines": 342,
+    "surviving_lines": 3053,
+    "churn_rate": 0.1007,
+    "commits": 52
+  },
+  {
+    "username": "carlos-marchal-ph",
+    "display_name": "Carlos Marchal",
+    "total_insertions": 11397,
+    "churned_lines": 4451,
+    "surviving_lines": 6946,
+    "churn_rate": 0.3905,
+    "commits": 41
+  },
+  {
+    "username": "mariusandra",
+    "display_name": "Marius Andra",
+    "total_insertions": 41662,
+    "churned_lines": 18652,
+    "surviving_lines": 23010,
+    "churn_rate": 0.4477,
+    "commits": 87
+  },
+  {
+    "username": "christiaan-ph",
+    "display_name": "Christiaan Hendriksen",
+    "total_insertions": 597,
+    "churned_lines": 20,
+    "surviving_lines": 577,
+    "churn_rate": 0.0335,
+    "commits": 26
+  },
+  {
+    "username": "arthurdedeus",
+    "display_name": "Arthur Moreira de Deus",
+    "total_insertions": 24614,
+    "churned_lines": 9784,
+    "surviving_lines": 14830,
+    "churn_rate": 0.3975,
+    "commits": 79
+  },
+  {
+    "username": "oliverb123",
+    "display_name": "Oliver Browne",
+    "total_insertions": 14096,
+    "churned_lines": 6512,
+    "surviving_lines": 7584,
+    "churn_rate": 0.462,
+    "commits": 56
+  },
+  {
+    "username": "vdekrijger",
+    "display_name": "Vasco de Krijger",
+    "total_insertions": 16531,
+    "churned_lines": 6835,
+    "surviving_lines": 9696,
+    "churn_rate": 0.4135,
+    "commits": 83
+  },
+  {
+    "username": "gustavohstrassburger",
+    "display_name": "Gustavo H. Strassburger",
+    "total_insertions": 16147,
+    "churned_lines": 7906,
+    "surviving_lines": 8241,
+    "churn_rate": 0.4896,
+    "commits": 78
+  },
+  {
+    "username": "matheus-vb",
+    "display_name": "Matheus Batista",
+    "total_insertions": 10691,
+    "churned_lines": 3894,
+    "surviving_lines": 6797,
+    "churn_rate": 0.3642,
+    "commits": 30
+  },
+  {
+    "username": "nickbest-ph",
+    "display_name": "Nick Best",
+    "total_insertions": 38425,
+    "churned_lines": 16716,
+    "surviving_lines": 21709,
+    "churn_rate": 0.435,
+    "commits": 66
+  },
+  {
+    "username": "dustinbyrne",
+    "display_name": "Dustin Byrne",
+    "total_insertions": 3270,
+    "churned_lines": 1722,
+    "surviving_lines": 1548,
+    "churn_rate": 0.5266,
+    "commits": 14
+  },
+  {
+    "username": "andrewjmcgehee",
+    "display_name": "andrew j. mcgehee",
+    "total_insertions": 19721,
+    "churned_lines": 5503,
+    "surviving_lines": 14218,
+    "churn_rate": 0.279,
+    "commits": 94
+  },
+  {
+    "username": "havenbarnes",
+    "display_name": "Haven",
+    "total_insertions": 12709,
+    "churned_lines": 6122,
+    "surviving_lines": 6587,
+    "churn_rate": 0.4817,
+    "commits": 71
+  },
+  {
+    "username": "rorylshanks",
+    "display_name": "Rory Shanks",
+    "total_insertions": 476,
+    "churned_lines": 0,
+    "surviving_lines": 476,
+    "churn_rate": 0.0,
+    "commits": 2
+  },
+  {
+    "username": "langesven",
+    "display_name": "Sven Lange",
+    "total_insertions": 29,
+    "churned_lines": 0,
+    "surviving_lines": 29,
+    "churn_rate": 0.0,
+    "commits": 2
+  },
+  {
+    "username": "marandaneto",
+    "display_name": "Manoel Aranda Neto",
+    "total_insertions": 210,
+    "churned_lines": 25,
+    "surviving_lines": 185,
+    "churn_rate": 0.119,
+    "commits": 7
+  },
+  {
+    "username": "jonathanlab",
+    "display_name": "Jonathan Mieloo",
+    "total_insertions": 462,
+    "churned_lines": 110,
+    "surviving_lines": 352,
+    "churn_rate": 0.2381,
+    "commits": 8
+  },
+  {
+    "username": "naji247",
+    "display_name": "Naseem Alnaji",
+    "total_insertions": 377,
+    "churned_lines": 258,
+    "surviving_lines": 119,
+    "churn_rate": 0.6844,
+    "commits": 2
+  },
+  {
+    "username": "timgl",
+    "display_name": "timgl",
+    "total_insertions": 955,
+    "churned_lines": 0,
+    "surviving_lines": 955,
+    "churn_rate": 0.0,
+    "commits": 7
+  },
+  {
+    "username": "andyzzhao",
+    "display_name": "Andy Zhao",
+    "total_insertions": 8782,
+    "churned_lines": 3591,
+    "surviving_lines": 5191,
+    "churn_rate": 0.4089,
+    "commits": 53
+  },
+  {
+    "username": "slshults",
+    "display_name": "Steven Shults",
+    "total_insertions": 439,
+    "churned_lines": 78,
+    "surviving_lines": 361,
+    "churn_rate": 0.1777,
+    "commits": 9
+  },
+  {
+    "username": "kliment-slice",
+    "display_name": "Kliment Minchev",
+    "total_insertions": 225,
+    "churned_lines": 0,
+    "surviving_lines": 225,
+    "churn_rate": 0.0,
+    "commits": 2
+  },
+  {
+    "username": "archiewood",
+    "display_name": "Archie Sarre Wood",
+    "total_insertions": 2,
+    "churned_lines": 0,
+    "surviving_lines": 2,
+    "churn_rate": 0.0,
+    "commits": 1
+  },
+  {
+    "username": "sarahxsanders",
+    "display_name": "Sarah Sanders",
+    "total_insertions": 13985,
+    "churned_lines": 486,
+    "surviving_lines": 13499,
+    "churn_rate": 0.0348,
+    "commits": 17
+  },
+  {
+    "username": "lmenezes",
+    "display_name": "Leonardo Menezes",
+    "total_insertions": 13549,
+    "churned_lines": 5789,
+    "surviving_lines": 7760,
+    "churn_rate": 0.4273,
+    "commits": 39
+  },
+  {
+    "username": "abhischekt",
+    "display_name": "Abhischek",
+    "total_insertions": 7137,
+    "churned_lines": 3965,
+    "surviving_lines": 3172,
+    "churn_rate": 0.5556,
+    "commits": 19
+  },
+  {
+    "username": "radu-raicea",
+    "display_name": "Radu Raicea",
+    "total_insertions": 25678,
+    "churned_lines": 10425,
+    "surviving_lines": 15253,
+    "churn_rate": 0.406,
+    "commits": 47
+  },
+  {
+    "username": "fuziontech",
+    "display_name": "James Greenhill",
+    "total_insertions": 5727,
+    "churned_lines": 5090,
+    "surviving_lines": 637,
+    "churn_rate": 0.8888,
+    "commits": 48
+  },
+  {
+    "username": "gewenyu99",
+    "display_name": "Vincent (Wen Yu) Ge",
+    "total_insertions": 9417,
+    "churned_lines": 308,
+    "surviving_lines": 9109,
+    "churn_rate": 0.0327,
+    "commits": 8
+  },
+  {
+    "username": "camerondeleone",
+    "display_name": "camerondeleone",
+    "total_insertions": 490,
+    "churned_lines": 0,
+    "surviving_lines": 490,
+    "churn_rate": 0.0,
+    "commits": 1
+  },
+  {
+    "username": "seangeiger",
+    "display_name": "Sean Geiger",
+    "total_insertions": 88,
+    "churned_lines": 0,
+    "surviving_lines": 88,
+    "churn_rate": 0.0,
+    "commits": 1
+  },
+  {
+    "username": "vmaineng",
+    "display_name": "Mai .",
+    "total_insertions": 1,
+    "churned_lines": 0,
+    "surviving_lines": 1,
+    "churn_rate": 0.0,
+    "commits": 1
+  },
+  {
+    "username": "sipa-echo-zaoa",
+    "display_name": "Andrea Zanotto",
+    "total_insertions": 2,
+    "churned_lines": 0,
+    "surviving_lines": 2,
+    "churn_rate": 0.0,
+    "commits": 1
+  },
+  {
+    "username": "feliperalmeida",
+    "display_name": "Felipe Rosa de Almeida",
+    "total_insertions": 151,
+    "churned_lines": 0,
+    "surviving_lines": 151,
+    "churn_rate": 0.0,
+    "commits": 1
+  },
+  {
+    "username": "phillram",
+    "display_name": "Phill",
+    "total_insertions": 2,
+    "churned_lines": 0,
+    "surviving_lines": 2,
+    "churn_rate": 0.0,
+    "commits": 1
+  },
+  {
+    "username": "kyleswank",
+    "display_name": "Kyle Swank",
+    "total_insertions": 5,
+    "churned_lines": 0,
+    "surviving_lines": 5,
+    "churn_rate": 0.0,
+    "commits": 1
+  },
+  {
+    "username": "mvanhorn",
+    "display_name": "Matt Van Horn",
+    "total_insertions": 39,
+    "churned_lines": 0,
+    "surviving_lines": 39,
+    "churn_rate": 0.0,
+    "commits": 1
+  },
+  {
+    "username": "clr182",
+    "display_name": "Christian Rafferty",
+    "total_insertions": 7623,
+    "churned_lines": 1,
+    "surviving_lines": 7622,
+    "churn_rate": 0.0001,
+    "commits": 16
+  },
+  {
+    "username": "raquelmsmith",
+    "display_name": "Raquel Smith",
+    "total_insertions": 7518,
+    "churned_lines": 1636,
+    "surviving_lines": 5882,
+    "churn_rate": 0.2176,
+    "commits": 14
+  },
+  {
+    "username": "darkopia",
+    "display_name": "Ben Lea",
+    "total_insertions": 719,
+    "churned_lines": 1,
+    "surviving_lines": 718,
+    "churn_rate": 0.0014,
+    "commits": 10
+  },
+  {
+    "username": "joethreepwood",
+    "display_name": "Joe Martin",
+    "total_insertions": 2,
+    "churned_lines": 0,
+    "surviving_lines": 2,
+    "churn_rate": 0.0,
+    "commits": 1
+  },
+  {
+    "username": "annaszell",
+    "display_name": "Anna Szell",
+    "total_insertions": 3,
+    "churned_lines": 0,
+    "surviving_lines": 3,
+    "churn_rate": 0.0,
+    "commits": 1
+  },
+  {
+    "username": "danielxnj",
+    "display_name": "Daniel J",
+    "total_insertions": 583,
+    "churned_lines": 244,
+    "surviving_lines": 339,
+    "churn_rate": 0.4185,
+    "commits": 9
+  },
+  {
+    "username": "kappa90",
+    "display_name": "Emanuele Capparelli",
+    "total_insertions": 12292,
+    "churned_lines": 5259,
+    "surviving_lines": 7033,
+    "churn_rate": 0.4278,
+    "commits": 52
+  },
+  {
+    "username": "xljones",
+    "display_name": "Xander",
+    "total_insertions": 1,
+    "churned_lines": 0,
+    "surviving_lines": 1,
+    "churn_rate": 0.0,
+    "commits": 1
+  },
+  {
+    "username": "ceyniustranberg",
+    "display_name": "Christophe Eynius Tranberg",
+    "total_insertions": 101,
+    "churned_lines": 0,
+    "surviving_lines": 101,
+    "churn_rate": 0.0,
+    "commits": 1
+  },
+  {
+    "username": "annikaschmid",
+    "display_name": "Annika \ud83e\udd94",
+    "total_insertions": 2,
+    "churned_lines": 0,
+    "surviving_lines": 2,
+    "churn_rate": 0.0,
+    "commits": 1
+  },
+  {
+    "username": "will-marella",
+    "display_name": "Will Marella",
+    "total_insertions": 1,
+    "churned_lines": 0,
+    "surviving_lines": 1,
+    "churn_rate": 0.0,
+    "commits": 1
+  },
+  {
+    "username": "Classy-Bear",
+    "display_name": "David",
+    "total_insertions": 2,
+    "churned_lines": 0,
+    "surviving_lines": 2,
+    "churn_rate": 0.0,
+    "commits": 1
+  },
+  {
+    "username": "posthog-bot",
+    "display_name": "PostHog Bot",
+    "total_insertions": 311,
+    "churned_lines": 0,
+    "surviving_lines": 311,
+    "churn_rate": 0.0,
+    "commits": 1
+  },
+  {
+    "username": "harihran-del",
+    "display_name": "HARIHARAN",
+    "total_insertions": 29,
+    "churned_lines": 0,
+    "surviving_lines": 29,
+    "churn_rate": 0.0,
+    "commits": 2
+  },
+  {
+    "username": "kurekszymon",
+    "display_name": "Szymon Kurek",
+    "total_insertions": 6,
+    "churned_lines": 0,
+    "surviving_lines": 6,
+    "churn_rate": 0.0,
+    "commits": 1
+  },
+  {
+    "username": "Nezz",
+    "display_name": "Adam Kapos",
+    "total_insertions": 14,
+    "churned_lines": 0,
+    "surviving_lines": 14,
+    "churn_rate": 0.0,
+    "commits": 1
+  },
+  {
+    "username": "lshaowei18",
+    "display_name": "Shao Wei",
+    "total_insertions": 1705,
+    "churned_lines": 0,
+    "surviving_lines": 1705,
+    "churn_rate": 0.0,
+    "commits": 1
+  },
+  {
+    "username": "fivestarspicy",
+    "display_name": "coryslater",
+    "total_insertions": 19,
+    "churned_lines": 0,
+    "surviving_lines": 19,
+    "churn_rate": 0.0,
+    "commits": 1
+  },
+  {
+    "username": "mircoboettcher",
+    "display_name": "Mirco Boettcher",
+    "total_insertions": 24,
+    "churned_lines": 0,
+    "surviving_lines": 24,
+    "churn_rate": 0.0,
+    "commits": 2
+  },
+  {
+    "username": "Copilot",
+    "display_name": "Copilot",
+    "total_insertions": 34,
+    "churned_lines": 0,
+    "surviving_lines": 34,
+    "churn_rate": 0.0,
+    "commits": 1
+  }
+]

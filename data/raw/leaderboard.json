@@ -1,0 +1,72 @@
+[
+  {
+    "username": "rafaeelaudibert",
+    "display_name": "Rafael Audibert",
+    "direct_percentile": 97.6,
+    "indirect_percentile": 95.2,
+    "combined_score": 96.4,
+    "surviving_lines": 40188,
+    "churn_rate": 0.416,
+    "commits": 142,
+    "review_comments_on_others": 45,
+    "formal_reviews": 53,
+    "prs_reviewed": 37,
+    "rank": 1
+  },
+  {
+    "username": "gantoine",
+    "display_name": "Georges-Antoine Assi",
+    "direct_percentile": 95.2,
+    "indirect_percentile": 97.6,
+    "combined_score": 96.4,
+    "surviving_lines": 25193,
+    "churn_rate": 0.3206,
+    "commits": 50,
+    "review_comments_on_others": 12,
+    "formal_reviews": 71,
+    "prs_reviewed": 65,
+    "rank": 2
+  },
+  {
+    "username": "tomasfarias",
+    "display_name": "Tom Owers",
+    "direct_percentile": 92.9,
+    "indirect_percentile": 92.9,
+    "combined_score": 92.9,
+    "surviving_lines": 19559,
+    "churn_rate": 0.3436,
+    "commits": 127,
+    "review_comments_on_others": 38,
+    "formal_reviews": 41,
+    "prs_reviewed": 10,
+    "rank": 3
+  },
+  {
+    "username": "jose-sequeira",
+    "display_name": "Jos\u00e9 Sequeira",
+    "direct_percentile": 85.7,
+    "indirect_percentile": 90.5,
+    "combined_score": 88.1,
+    "surviving_lines": 23301,
+    "churn_rate": 0.4937,
+    "commits": 100,
+    "review_comments_on_others": 32,
+    "formal_reviews": 24,
+    "prs_reviewed": 11,
+    "rank": 4
+  },
+  {
+    "username": "pauldambra",
+    "display_name": "Paul D'Ambra",
+    "direct_percentile": 76.2,
+    "indirect_percentile": 83.3,
+    "combined_score": 79.8,
+    "surviving_lines": 16171,
+    "churn_rate": 0.4214,
+    "commits": 238,
+    "review_comments_on_others": 4,
+    "formal_reviews": 27,
+    "prs_reviewed": 25,
+    "rank": 5
+  }
+]
