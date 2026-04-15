@@ -43,14 +43,14 @@ function buildRankings(direct, indirect) {
 }
 
 // ── Cursor tooltip ────────────────────────────────────────────────────────
-function CursorTooltip({ eng, context, mousePos, totalContributors }) {
+function CursorTooltip({ eng, context, mousePos, totalContributors, reviewShareMap }) {
   if (!eng || !mousePos) return null
 
   let lines = []
   if (context === 'direct') {
     lines = [
       { text: `${eng.display_name}`, bold: true },
-      { text: `wrote ${fmt(eng.surviving_lines)} surviving lines` },
+      { text: `wrote ${fmt(eng.surviving_lines)} surviving lines`, bold: true },
       { text: `${fmt(eng.total_insertions ?? eng.surviving_lines + eng.churned_lines)} total lines added` },
       { text: `${pct(eng.churn_rate)} churn rate (reworked within window)` },
       { text: `across ${fmt(eng.commits)} commits` },
@@ -65,11 +65,10 @@ function CursorTooltip({ eng, context, mousePos, totalContributors }) {
       { text: `Score = (${eng.direct_percentile} + ${eng.indirect_percentile}) / 2 = ${eng.combined_score}` },
     ]
   } else {
+    const share = reviewShareMap?.[eng.username] ?? 0
     lines = [
       { text: `${eng.display_name}`, bold: true },
-      { text: `reviewed ${fmt(eng.prs_reviewed)} pull requests` },
-      { text: `left ${fmt(eng.review_comments_on_others)} inline comments` },
-      { text: `submitted ${fmt(eng.formal_reviews)} formal reviews` },
+      { text: `${(share * 100).toFixed(0)}% of total PR review activity`, bold: true, purple: true },
     ]
   }
 
@@ -86,7 +85,7 @@ function CursorTooltip({ eng, context, mousePos, totalContributors }) {
           fontFamily: 'JetBrains Mono, monospace',
           fontSize: l.bold ? 11 : 10,
           fontWeight: l.bold ? 700 : 400,
-          color: l.bold ? '#f9fafb' : '#9ca3af',
+          color: l.purple ? '#a78bfa' : l.bold ? '#f9fafb' : '#9ca3af',
           lineHeight: 1.6,
         }}>{l.text}</div>
       ))}
@@ -168,6 +167,10 @@ function DirectChart({ rankMap, data, hoveredUser, onHover, onLeave, onMouseMove
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+      <div style={{ display: 'flex', gap: 4, paddingLeft: 82, marginBottom: 2 }}>
+        <span style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 8, color: '#111827' }}>ordered by</span>
+        <span style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 8, color: '#16a34a' }}>surviving lines</span>
+      </div>
       {rows.map(eng => {
         const total = eng.total_insertions || (eng.surviving_lines + (eng.churned_lines ?? 0))
         const survPct = (eng.surviving_lines / maxTotal) * 100
@@ -188,8 +191,8 @@ function DirectChart({ rankMap, data, hoveredUser, onHover, onLeave, onMouseMove
               <div style={{ width: `${survPct}%`, background: '#22c55e', borderRadius: '4px 0 0 4px' }} />
               <div style={{ width: `${churnPct}%`, background: '#fca5a5' }} />
             </div>
-            <div style={{ width: 40, flexShrink: 0, fontFamily: 'JetBrains Mono, monospace', fontSize: 9, color: isHov ? '#374151' : '#9ca3af', textAlign: 'right', fontWeight: isHov ? 700 : 400 }}>
-              {(eng.churn_rate * 100).toFixed(0)}% ch
+            <div style={{ width: 52, flexShrink: 0, fontFamily: 'JetBrains Mono, monospace', fontSize: 9, color: '#16a34a', textAlign: 'right' }}>
+              {eng.surviving_lines.toLocaleString()}
             </div>
           </div>
         )
@@ -253,6 +256,10 @@ function PieChart({ rankMap, data, hoveredUser, onHover, onLeave, onMouseMove })
         <text x={80} y={88} textAnchor="middle" style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 9, fill: '#9ca3af' }}>share</text>
       </svg>
       <div style={{ display: 'flex', flexDirection: 'column', gap: 5, flex: 1 }}>
+        <div style={{ display: 'flex', gap: 4, marginBottom: 2 }}>
+          <span style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 8, color: '#111827' }}>ordered by</span>
+          <span style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 8, color: '#7c3aed' }}>% of total PR review activity (inline comments + formal reviews ×2)</span>
+        </div>
         {top8.map((s, i) => {
           const isHov = s.eng.username === hoveredUser
           const dimmed = hoveredUser && !isHov
@@ -270,11 +277,8 @@ function PieChart({ rankMap, data, hoveredUser, onHover, onLeave, onMouseMove })
               <span style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 10, color: isHov ? '#111827' : '#374151', fontWeight: isHov ? 700 : 400, flex: 1, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                 {s.eng.display_name?.split(' ')[0] || s.eng.username}
               </span>
-              <span style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 9, color: '#9ca3af', flexShrink: 0, width: 26 }}>
+              <span style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 9, color: '#7c3aed', flexShrink: 0, width: 28 }}>
                 {(s.fraction * 100).toFixed(0)}%
-              </span>
-              <span style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 9, color: '#d1d5db', flexShrink: 0, width: 26, textAlign: 'right' }}>
-                {s.eng.prs_reviewed}pr
               </span>
             </div>
           )
@@ -365,6 +369,13 @@ export default function App() {
 
   const rankMap = Object.fromEntries(rankings.map(r => [r.username, r.rank]))
 
+  const reviewShareMap = (() => {
+    const scores = indirect.map(i => (i.review_comments_on_others ?? 0) + (i.formal_reviews ?? 0) * 2)
+    const totalScore = scores.reduce((a, b) => a + b, 0)
+    if (!totalScore) return {}
+    return Object.fromEntries(indirect.map((i, idx) => [i.username, scores[idx] / totalScore]))
+  })()
+
   const totalPages = Math.ceil(rankings.length / PAGE_SIZE)
   const pageItems  = rankings.slice(page * PAGE_SIZE, (page + 1) * PAGE_SIZE)
 
@@ -385,7 +396,7 @@ export default function App() {
         button:hover:not(:disabled) { opacity: 0.7; }
       `}</style>
 
-      <CursorTooltip eng={hoveredEngData} context={tooltipCtx} mousePos={mousePos} totalContributors={rankings.length} />
+      <CursorTooltip eng={hoveredEngData} context={tooltipCtx} mousePos={mousePos} totalContributors={rankings.length} reviewShareMap={reviewShareMap} />
 
       <div style={{
         height: '100dvh', display: 'grid', gridTemplateRows: 'auto 1fr auto',
